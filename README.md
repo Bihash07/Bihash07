@@ -80,11 +80,11 @@ I'm currently available for **freelance projects, contracts and full-time roles*
 
 ## Featured Projects
 
-**[Language Passport](https://github.com/your-username/language-passport) :**
-Personalised AI language tutor built with React and modern AI APIs.
+**[Focus Todo App](https://github.com/Bihash07/focus-todo-app):**
+An offline-friendly task manager built with JavaScript. Tasks are stored in the browser, with optional Supabase sync.
 
-**[Cutestuff.lk](https://your-link) :**
-E-commerce and creative brand I founded, covering the storefront, operations and tooling end to end.
+**[SLIIT Deep Learning Assignment](https://github.com/Bihash07/sliit-deep-learning-assignment):**
+A Python and TensorFlow coursework project that trains and evaluates a classifier on synthetic student data.
 
 > More work in the pinned repositories below 👇
 
