@@ -22,11 +22,15 @@ I'm an IT undergraduate with prior quality assurance internship experience, free
 
 ## Featured projects
 
-| Project | What it does |
-| --- | --- |
-| **[CuteStuff.lk — Live storefront](https://cutestufflk.netlify.app/)** | A full-stack e-commerce platform for personalized gifts and stationery. Includes responsive shopping, product and inventory management, order administration and PDF invoicing. **React · TypeScript · Vite · Supabase · Cloudinary**. Business source code remains private. |
-| **[Focus Todo App](https://github.com/Bihash07/focus-todo-app)** | An offline-friendly task manager using browser storage, with optional Supabase synchronization. **JavaScript · Supabase** |
-| **[SLIIT Deep Learning Assignment](https://github.com/Bihash07/sliit-deep-learning-assignment)** | Coursework that trains and evaluates a classifier using synthetic student data. **Python · TensorFlow** |
+<p align="center">
+  <a href="https://cutestufflk.netlify.app/"><img src="assets/project-cutestuff.svg" width="48%" alt="CuteStuff.lk — Live e-commerce storefront with inventory, orders, administration and PDF invoicing. React, TypeScript, Supabase. Open the live storefront." /></a>
+  <a href="https://github.com/Bihash07/focus-todo-app"><img src="assets/project-focus-todo.svg" width="48%" alt="Focus Todo App — Offline-friendly task manager with JavaScript, browser storage and optional Supabase sync. Open the repository." /></a>
+</p>
+<p align="left">
+  <a href="https://github.com/Bihash07/sliit-deep-learning-assignment"><img src="assets/project-deep-learning.svg" width="48%" alt="SLIIT Deep Learning Assignment — Python and TensorFlow coursework training and evaluating a classifier on synthetic student data. Open the repository." /></a>
+</p>
+
+<sub>Click a project card to explore it. CuteStuff's business source code remains private.</sub>
 
 ## Engineering toolkit
 
