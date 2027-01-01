@@ -4,7 +4,7 @@
 
 <br />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=18&amp;duration=3000&amp;pause=1200&amp;color=38BDF8&amp;center=true&amp;vCenter=true&amp;width=720&amp;lines=Build+practical+software;Test+reliably;Learn+and+deploy+applied+AI" alt="Build practical software. Test reliably. Learn and deploy applied AI." />
+<img src="https://readme-typing-svg.demolab.com?font=Inter&amp;size=18&amp;duration=3000&amp;pause=1200&amp;color=38BDF8&amp;center=true&amp;vCenter=true&amp;width=720&amp;lines=Build+practical+software;Test+reliably;Learn+and+deploy+applied+AI" alt="Build practical software. Test reliably. Learn and deploy applied AI." />
 
 **Software developer · Based in Sri Lanka · Open to work**
 
@@ -37,29 +37,15 @@ I'm an IT undergraduate with prior quality assurance internship experience, free
 
 **Full-stack & databases**
 
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![HTML](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=black)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+<p><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="20" height="20" alt="" />&nbsp;React&ensp;&ensp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" width="20" height="20" alt="" />&nbsp;TypeScript&ensp;&ensp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="20" height="20" alt="" />&nbsp;JavaScript&ensp;&ensp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" width="20" height="20" alt="" />&nbsp;HTML&ensp;&ensp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" width="20" height="20" alt="" />&nbsp;CSS&ensp;&ensp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/supabase/supabase-original.svg" width="20" height="20" alt="" />&nbsp;Supabase&ensp;&ensp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" width="20" height="20" alt="" />&nbsp;PostgreSQL</p>
 
 **Software quality & development**
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square)
-![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white)
-![Appium](https://img.shields.io/badge/Appium-662D91?style=flat-square&logo=appium&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+<p><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" width="20" height="20" alt="" />&nbsp;Java&ensp;&ensp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/selenium/selenium-original.svg" width="20" height="20" alt="" />&nbsp;Selenium&ensp;&ensp;<img src="https://cdn.simpleicons.org/appium/9B70D5" width="20" height="20" alt="" />&nbsp;Appium&ensp;&ensp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postman/postman-original.svg" width="20" height="20" alt="" />&nbsp;Postman&ensp;&ensp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="20" height="20" alt="" />&nbsp;Git&ensp;&ensp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" width="20" height="20" alt="" />&nbsp;Linux</p>
 
 **Currently developing**
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Applied AI](https://img.shields.io/badge/Applied_AI-334155?style=flat-square)
-![AI agents](https://img.shields.io/badge/AI_Agents-334155?style=flat-square)
-![RAG](https://img.shields.io/badge/RAG-334155?style=flat-square)
+<p><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="20" height="20" alt="" />&nbsp;Python&ensp;&ensp;Applied AI&ensp;&ensp;AI agents&ensp;&ensp;RAG</p>
 
 ## Current focus
 
