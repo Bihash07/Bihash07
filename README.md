@@ -1,112 +1,83 @@
 <div align="center">
 
-# Bihash Arulampalam
+<img src="assets/profile-banner-2027.svg" alt="Bihash Arulampalam — Full-Stack Development · Applied AI · Automation — Aspiring Forward Deployed Engineer" width="100%" />
 
-### AI-Powered Apps · Full-Stack Development · Test Automation
+<br />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=6C63FF&center=true&vCenter=true&width=620&lines=Building+AI-powered+applications;Full-stack+web+%26+API+development;Test+automation+%26+software+quality;Open+to+work+%E2%80%94+let%27s+talk" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=18&amp;duration=3000&amp;pause=1200&amp;color=38BDF8&amp;center=true&amp;vCenter=true&amp;width=720&amp;lines=Build+practical+software;Test+reliably;Learn+and+deploy+applied+AI" alt="Build practical software. Test reliably. Learn and deploy applied AI." />
 
-<br/>
+**Software developer · Based in Sri Lanka · Open to work**
 
-![Open to work](https://img.shields.io/badge/Open_to_work-Freelance_%26_Full--time-2ea44f?style=for-the-badge)
-![Location](https://img.shields.io/badge/Based_in-Sri_Lanka_|_Remote-6C63FF?style=for-the-badge)
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://bihash.netlify.app/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-1e293b?style=for-the-badge&logo=vercel&logoColor=white)](https://bihash.netlify.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bihash-arulampalam/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:bihash.info@gmail.com)
+[![Email](https://img.shields.io/badge/Email-334155?style=for-the-badge&logo=gmail&logoColor=white)](mailto:bihash.info@gmail.com)
 
 </div>
 
----
+## About me
 
-## About
+I build practical software and explore AI-enabled workflows that solve real business problems. My focus is full-stack development, software quality and applied AI, with a long-term interest in forward deployed engineering.
 
-I build software that works reliably and uses AI where it actually helps. From intelligent assistants and automation workflows to full-stack web apps and well-tested APIs, I take solutions from idea to a working, end-to-end product.
+I'm an IT undergraduate with prior quality assurance internship experience, freelance projects and hands-on experience building and releasing web applications. I'm open to junior and associate software engineering opportunities, freelance work and client-facing technical projects.
 
-I'm currently available for **freelance projects, contracts and full-time roles**.
+## Featured projects
 
-## What I Build
+| Project | What it does |
+| --- | --- |
+| **[CuteStuff.lk — Live storefront](https://cutestufflk.netlify.app/)** | A full-stack e-commerce platform for personalized gifts and stationery. Includes responsive shopping, product and inventory management, order administration and PDF invoicing. **React · TypeScript · Vite · Supabase · Cloudinary**. Business source code remains private. |
+| **[Focus Todo App](https://github.com/Bihash07/focus-todo-app)** | An offline-friendly task manager using browser storage, with optional Supabase synchronization. **JavaScript · Supabase** |
+| **[SLIIT Deep Learning Assignment](https://github.com/Bihash07/sliit-deep-learning-assignment)** | Coursework that trains and evaluates a classifier using synthetic student data. **Python · TensorFlow** |
 
-| | |
-|---|---|
-| **AI-Powered Applications** | Turning modern AI models and APIs into useful applications, intelligent assistants and automation workflows. |
-| **Full-Stack Software Development** | Building responsive web applications, REST APIs, backend services and database-driven systems. |
-| **Test Automation & Software Quality** | Developing automated test suites, testing APIs and making sure applications work reliably across different scenarios. |
-| **Intelligent Systems & Integration** | Connecting AI services, external APIs, databases and software components into practical, end-to-end solutions. |
+## Engineering toolkit
 
-<!-- ## ⚡ Tech Stack
+**Full-stack & databases**
 
-### AI & Machine Learning
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
-![Anthropic](https://img.shields.io/badge/Anthropic-191919?style=for-the-badge&logo=anthropic&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![Google ADK](https://img.shields.io/badge/Google%20ADK-4285F4?style=for-the-badge&logo=google&logoColor=white)
--
-### Python & Backend Development
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
--
-### Frontend Development
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
--
-### Backend & Databases
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
--
-### Testing & Automation
-![Appium](https://img.shields.io/badge/Appium-3DDC84?style=for-the-badge&logo=appium&logoColor=white)
-![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white)
--
-### Developer Tools & Version Control
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-- -->
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![HTML](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=black)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 
-## Featured Projects
+**Software quality & development**
 
-**[Focus Todo App](https://github.com/Bihash07/focus-todo-app):**
-An offline-friendly task manager built with JavaScript. Tasks are stored in the browser, with optional Supabase sync.
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square)
+![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white)
+![Appium](https://img.shields.io/badge/Appium-662D91?style=flat-square&logo=appium&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
-**[SLIIT Deep Learning Assignment](https://github.com/Bihash07/sliit-deep-learning-assignment):**
-A Python and TensorFlow coursework project that trains and evaluates a classifier on synthetic student data.
+**Currently developing**
 
-> More work in the pinned repositories below 👇
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Applied AI](https://img.shields.io/badge/Applied_AI-334155?style=flat-square)
+![AI agents](https://img.shields.io/badge/AI_Agents-334155?style=flat-square)
+![RAG](https://img.shields.io/badge/RAG-334155?style=flat-square)
 
-## Developer Analytics
+## Current focus
+
+- Strengthening software engineering fundamentals and building reliable full-stack solutions.
+- Exploring AI agents, retrieval-augmented generation and practical business automation.
+- Improving testing, deployment and customer-facing technical communication.
+
+## Developer activity
 
 <div align="center">
 
-<img src="assets/dev-wrapped.svg" width="100%" alt="My Developer Wrapped: contributions, lines of code, languages, activity by month, day and time" />
+<img src="assets/dev-wrapped.svg" width="100%" alt="Developer activity: contributions, languages and work over time" />
 
-<!-- <sub>Auto-updated daily from my GitHub activity, private work included.</sub> -->
+</div>
 
+## Let's connect
 
-## 🤝 Let's Work Together
+Interested in software development, thoughtful automation or building useful AI-enabled solutions?
 
-Have an AI idea, an app to build, or software that needs solid testing?
+**[Portfolio](https://bihash.netlify.app/) · [LinkedIn](https://www.linkedin.com/in/bihash-arulampalam/) · [Email](mailto:bihash.info@gmail.com)**
 
-**[bihash.info@gmail.com](mailto:bihash.info@gmail.com)** | **[portfolio](https://bihash.netlify.app/)**
-
-
+<div align="center">
 
 *Build it smart. Test it well. Ship it reliably.*
 
 </div>
-
-
