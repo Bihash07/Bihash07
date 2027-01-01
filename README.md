@@ -21,7 +21,7 @@
   <img src="assets/project-ai-agent-workflow.svg" width="48%" alt="AI Agent Workflow — Upcoming personal assistant for tool integration, task orchestration and workflow automation. Planned: Python, LLM APIs, SQLite. Coming soon." />
 </p>
 
-<sub>Explore the available project links. AI Agent Workflow is upcoming; CuteStuff’s business source code remains private.</sub>
+<sub>[CuteStuff case study](case-studies/cutestuff.md) · [Live storefront](https://cutestufflk.netlify.app/) · AI Agent Workflow is upcoming; business source code remains private.</sub>
 
 ## Engineering toolkit
 
