@@ -1,5 +1,7 @@
 <img src="assets/profile-banner-2027.svg" alt="Bihash Arulampalam — Software Engineer · Full-Stack Development · Applied AI · Automation · Aspiring Forward Deployed Engineer" width="100%" />
+
 ### I build practical software and AI-enabled workflows that solve real business problems.
+
 <p>
   <a href="https://bihash.netlify.app/"><img src="assets/link-portfolio.svg" height="40" alt="Portfolio" /></a>&nbsp;
   <a href="https://www.linkedin.com/in/bihash-arulampalam/"><img src="assets/link-linkedin.svg" height="40" alt="LinkedIn" /></a>&nbsp;
