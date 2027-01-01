@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/profile-banner-2027.svg" alt="Bihash Arulampalam — Full-Stack Development · Applied AI · Automation — Aspiring Forward Deployed Engineer" width="100%" />
+<img src="assets/profile-banner-2027.svg" alt="Bihash Arulampalam — Software Engineer · Full-Stack Development · Applied AI · Automation" width="100%" />
 
 <br />
 
