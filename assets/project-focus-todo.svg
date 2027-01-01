@@ -4,7 +4,7 @@
 <rect x="1" y="1" width="518" height="188" rx="16" fill="#101722" stroke="#364153" stroke-width="2"/>
 <rect x="20" y="20" width="50" height="50" rx="11" fill="#60a5fa" fill-opacity=".15"/>
 <g stroke="#60a5fa" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="translate(30 30)"><rect x="3" y="3" width="24" height="24" rx="5"/><path d="m9 16 4 4 8-10"/></g>
-<g font-family="Arial, Helvetica, sans-serif">
+<g font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif">
 <text x="84" y="45" fill="#f3f6fb" font-size="22" font-weight="700">Focus Todo App</text>
 <text x="84" y="66" fill="#aab7cb" font-size="12">PRODUCTIVITY APP</text>
 <text x="22" y="100" fill="#d5deeb" font-size="15">Offline-friendly task manager with browser</text>
