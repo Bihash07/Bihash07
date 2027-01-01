@@ -26,11 +26,12 @@ I'm an IT undergraduate with prior quality assurance internship experience, free
   <a href="https://cutestufflk.netlify.app/"><img src="assets/project-cutestuff.svg" width="48%" alt="CuteStuff.lk — Live e-commerce storefront with inventory, orders, administration and PDF invoicing. React, TypeScript, Supabase. Open the live storefront." /></a>
   <a href="https://github.com/Bihash07/focus-todo-app"><img src="assets/project-focus-todo.svg" width="48%" alt="Focus Todo App — Offline-friendly task manager with JavaScript, browser storage and optional Supabase sync. Open the repository." /></a>
 </p>
-<p align="left">
+<p align="center">
   <a href="https://github.com/Bihash07/sliit-deep-learning-assignment"><img src="assets/project-deep-learning.svg" width="48%" alt="SLIIT Deep Learning Assignment — Python and TensorFlow coursework training and evaluating a classifier on synthetic student data. Open the repository." /></a>
+  <img src="assets/project-ai-agent-workflow.svg" width="48%" alt="AI Agent Workflow — Upcoming personal assistant for tool integration, task orchestration and workflow automation. Planned: Python, LLM APIs, SQLite. Coming soon." />
 </p>
 
-<sub>Click a project card to explore it. CuteStuff's business source code remains private.</sub>
+<sub>Explore the available project links. AI Agent Workflow is upcoming; CuteStuff’s business source code remains private.</sub>
 
 ## Engineering toolkit
 
